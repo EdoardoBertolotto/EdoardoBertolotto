@@ -14,7 +14,9 @@ Main projects:
 Hobbies:
 
 I like watching movies of all genres and eras.
+
 Participate in CTFs and play video games when I have free time.
+
 I enjoy repairing computers and electronic devices.
 
 <!--
